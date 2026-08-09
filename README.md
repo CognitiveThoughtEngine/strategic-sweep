@@ -73,9 +73,9 @@ A sweep's recommendations become inputs to the constitutional gate evaluation. E
 
 ## Status
 
-**v0.1 — initial publish.** Methodology stable; templates curated from a 98-day production deployment using HRAO-E v1.5. See the [hrao_e_production_evidence example](https://github.com/CognitiveThoughtEngine/constitutional-agent-governance/blob/master/examples/hrao_e_production_evidence.md) in the parent library for what the gates + sweep discipline have caught together.
+**Experimental v0.1** — a methodology derived from use within the HRAO-E reference environment; not independently validated outside that context. See the [hrao_e_production_evidence example](https://github.com/CognitiveThoughtEngine/constitutional-agent-governance/blob/main/examples/hrao_e_production_evidence.md) in the parent library for what the gates + sweep discipline have caught together.
 
-Forthcoming (planned, not yet shipped):
+Possible future work (no committed timeline):
 
 - `protocols/hc8_corrections.md` — corrections artifact protocol when prior sweep claims are falsified
 - `protocols/retraction_ledger.md` — append-only ledger pattern + closure discipline
